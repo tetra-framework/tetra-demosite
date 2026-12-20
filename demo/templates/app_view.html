@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% load tetra %}
+
+{% block content %}
+    <nav>
+      {% Link to="/app" label="Home" attrs: class="btn btn-primary" / %}
+      {% Link to="/app/about" label="About" / %}
+    </nav>
+  {% spa.AppRouter / %}
+{% endblock %}

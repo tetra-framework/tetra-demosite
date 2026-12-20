@@ -138,3 +138,7 @@ def set_language_auto(request):
     response = HttpResponseRedirect(next_url)
     response.delete_cookie(settings.LANGUAGE_COOKIE_NAME)
     return response
+
+
+def app_view(request):
+    return render(request, "app_view.html")
